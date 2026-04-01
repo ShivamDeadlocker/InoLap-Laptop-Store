@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #bor {
+        background-color: aqua;
+
+        /* Following 3 main properties of border should be there */
+        border-width: 20px;
+        border-style: solid;
+        border-color: rgb(219, 7, 7);
+        margin-bottom: 2%;
+      }
+
+      /* Border Short Hand */
+      #bsor {
+        border: 10px double #00f00f;
+        margin-bottom: 2%;
+      }
+
+      /* Border Top Left Right Bottom */
+      #btlrb {
+        border-top: 10px double #00f00f;
+        border-bottom: 15px dotted #124cec;
+        border-left: 20px solid #f57e0f;
+        border-right: 25px none #f4f7f5;
+        margin-bottom: 2%;
+      }
+
+      /* Border Outline and Outline - Offset */
+      #botl {
+        border: 5px double rgb(164, 25, 228);
+        outline: 5px solid #f57e0f;
+        outline-offset: 5px;
+        margin-bottom: 2%;
+      }
+
+      /*  Border Radius */
+      #borad {
+        border: 5px solid rgb(233, 97, 7);
+
+        /* Topright Topleft Bottomleft Bottomright */
+        border-radius: 15px 50px 30px 50px;
+
+        background-color: aquamarine;
+        padding-left: 25%;
+        margin-bottom: 2%;
+      }
+
+      /* Box Shadow */
+      #bosh {
+        border: 5px solid rgb(233, 97, 7);
+
+        /* Topleft Topright Bottomright Bottomleft  */
+        border-radius: 15px 50px 30px 50px;
+
+        padding-left: 25%;
+        /* h-offset v-offset blur spread color*/
+        box-shadow: 10px 15px 2px 2px #124cec;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="bor">
+      <h1>Inogic Tech Ind. Pvt. Ltd.</h1>
+    </div>
+    <div id="bsor">
+      <h2>One - Stop Cost Effective</h2>
+    </div>
+    <div id="btlrb">
+      <h2>Innovation Center !!!</h2>
+    </div>
+    <div id="botl">
+      <h2>For All your Dynamics 365</h2>
+    </div>
+    <div id="borad">
+      <h1>And Power Platform Development Requirement</h1>
+    </div>
+    <div id="bosh">
+      <h2>Thank You!!!</h2>
+    </div>
+  </body>
+</html>

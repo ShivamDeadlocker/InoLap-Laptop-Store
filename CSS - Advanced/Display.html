@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div {
+        width: 100%;
+        height: 20%;
+        border: 1px solid grey;
+        background-color: rgb(250, 214, 214);
+        padding: 10px 0;
+        margin-bottom: 10px;
+      }
+
+      /* display: {value}
+        block - take the entire row , we can use the height and width Property
+        inline - only take the rquired space
+        inline-block - mix combination, we can use the height and width
+        none - hide the element 
+      */
+
+      span
+      {
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+        <h1>Display </h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam, earum
+        beatae amet eaque cumque <span>I am Inogian!!!</span> adipisci, porro
+        voluptas mollitia voluptates iusto rerum, perferendis ea pariatur
+        inventore dolorum debitis reiciendis non.
+      </p>
+
+      <!-- display: none; = element will be not visible and not take any space 
+           visibility: {value} => hidden = element will not visible and take a space / 
+                                  visible = element will be visible  -->
+                                  
+      <span style="display: none;">Power Platform</span>
+      <span style="visibility: hidden;">Power Platform</span>
+      <span style="visibility: visible;">Power Platform</span>
+
+      <span style="display: inline-block; width: 200px; height: 100px; background-color: aqua;">Dynamics 365 </span>
+    </div>
+  </body>
+</html>

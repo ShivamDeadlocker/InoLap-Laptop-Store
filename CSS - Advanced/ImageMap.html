@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      div {
+        width: auto;
+        height: auto;
+        border: 2px solid rgb(0, 0, 0);
+        background-color: rgb(146, 168, 240);
+        padding: 10px 0;
+      }
+
+      h2 {
+        text-align: center;
+        text-transform: capitalize;
+        border: 2px solid #999999;
+        padding: 5px;
+        background-color: bisque;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <h2>Image Map</h2>
+      <img src="./img/worldmap.jpg" usemap="#mymap" />
+      <map name="mymap">
+        <area
+          shape="rect"
+          coords="430, 481, 316, 403"
+          href="https://www.canada.ca/en.html"
+        />
+        <area
+          shape="rect"
+          coords="1261, 670, 1329, 766"
+          href="https://www.india.gov.in/"
+        />
+      </map>
+    </div>
+  </body>
+</html>

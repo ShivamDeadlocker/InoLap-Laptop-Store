@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #text {
+        /* text-align: {values}; left, right, center, justify */
+        text-align: left;
+        text-decoration: underline;
+        text-transform: lowercase;
+
+        /* text-indent is only applied to the 1st line */
+        text-indent: 100px;
+      }
+
+      #line {
+        /* value can be positive or negative  */
+        letter-spacing: 2px;
+
+        /* value can be positive or negative or in percentage */
+        line-height: 30px;
+
+        /* value can be positive or negative */
+        word-spacing: 2em;
+      }
+
+      #shadow {
+        /*  h-shadow = +ve/-ve
+            v-shadow = +ve/-ve
+            blur-radius = +ve
+            color = any
+        */
+        text-shadow: 20px 20px 2px #ff0000;
+      }
+
+      #whiteSpace{
+        white-space: pre-wrap;
+        direction: rtl;
+        unicode-bidi: bidi-override;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div>
+      <h3>Text Format CSS</h3>
+      <hr />
+      <p id="text">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. At voluptas
+        aliquam aliquid sed, natus, vero minus animi debitis magni odit dicta.
+        Totam corporis nobis dolores molestiae quaerat atque ipsam!
+        Consequuntur.
+      </p>
+    </div>
+    <hr />
+    <div>
+      <h3>Line - Letter CSS</h3>
+      <hr />
+      <p id="line">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. At voluptas
+        aliquam aliquid sed, natus, vero minus animi debitis magni odit dicta.
+        Totam corporis nobis dolores molestiae quaerat atque ipsam!
+        Consequuntur. Lorem ipsum dolor sit amet consectetur adipisicing elit.
+        Eligendi culpa cum architecto, tempora asperiores eius blanditiis nam
+        velit neque? Qui exercitationem itaque porro vel sint, provident
+        voluptates odit tenetur minus?
+      </p>
+    </div>
+    <hr />
+    <div>
+      <h2 id="shadow">Inogic Tech Ind. Pvt. Ltd.</h2>
+    </div>
+    <hr />
+    <div>
+      <p id="whiteSpace">
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae ratione
+        a perspiciatis cumque inventore expedita repellendus accusantium ea
+        maxime. Possimus impedit nam fuga libero accusantium! Placeat saepe
+        ipsum eligendi laborum.
+      </p>
+    </div>
+  </body>
+</html>

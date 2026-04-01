@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      /* Sticky */
+      .navbar {
+        background: black;
+        color: white;
+        padding: 10px;
+        /* With Sticky the top, left, right, bottom is required (anyone) it tell browser when to stck after the reaching */
+        position: sticky;
+        top: 0;
+      }
+
+      /* Relative is a parent 
+      Absolute is a child - it take the top , bottom etc with resect to it paranet i.e relative */
+      /* CARD */
+      .card {
+        width: 300px;
+        height: 200px;
+        border: 2px solid black;
+        margin: 50px;
+        position: relative; /* parent for absolute */
+      }
+
+      /* ABSOLUTE BADGE */
+      .badge {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        background: red;
+        color: white;
+        padding: 5px;
+      }
+
+      /* RELATIVE MOVE */
+      .title {
+        position: relative;
+        left: 20px;
+      }
+
+      /* FIXED BUTTON */
+      .help {
+        position: fixed;
+        bottom: 20px;
+        right: 20px;
+        background: blue;
+        color: white;
+        padding: 10px;
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div class="navbar">Laptop Store</div>
+    <div class="card">
+      <div class="badge">NEW</div>
+      <h3 class="title">HP Laptop</h3>
+      <p>Price: ₹50,000</p>
+    </div>
+    <div class="help">Help</div>
+  </body>
+</html>

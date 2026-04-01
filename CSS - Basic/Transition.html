@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      #sec1 {
+        width: 100px;
+        height: 50px;
+        border: 2px solid #124cec;
+        border-radius: 20px 10px 20px 10px;
+        padding: 20px;
+        margin: 30px;
+      }
+
+      /* selector {
+                transition: property duration timing-function delay;
+        } */
+
+       /* selector:hover {
+                transform: scale(n) rotate(90deg) translate(x,y) translateX(x)  translateY(y) skew(n);
+        } */ 
+         
+        /*
+        transform-origin : 9 values {top, center, bottom => left, center, right} 
+         */
+
+      #simEffe1 {
+        text-align: center;
+        background-color: rgb(245, 115, 9);
+        transition: 0.5s;
+      }
+
+      #simEffe1:hover {
+        background-color: red;
+        box-shadow: 10px 15px 2px 2px #124cec;
+        transform: scale(1.5) translate(10px, 20px);
+      }
+
+      #simEffe2 {
+        text-align: center;
+        background-color: rgb(140, 140, 243);
+        transition: 0.5s;
+      }
+
+      #simEffe2:hover {
+        background-color: rgb(243, 247, 8);
+        box-shadow: 10px 15px 2px 2px #124cec;
+        transform: scale(1.5) rotate(90deg);
+        transform-origin: center center;
+      }
+
+      #simEffe3 {
+        text-align: center;
+        background-color: rgb(9, 233, 95);
+        transition: 0.5s;
+      }
+
+      #simEffe3:hover {
+        background-color: rgb(5, 175, 82);
+        box-shadow: 10px 15px 2px 2px #124cec;
+        transform: scale(1.5) translateX(20px) translateY(10px);
+      }
+      
+    </style>
+  </head>
+  <body>
+    <div id="sec1">
+      <button id="simEffe1">Goa</button>
+    </div>
+    <div id="sec1">
+      <button id="simEffe2">Mumbai</button>
+    </div>
+    <div id="sec1">
+      <button id="simEffe3">Delhi</button>
+    </div>
+  </body>
+</html>
